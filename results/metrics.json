@@ -1,0 +1,80 @@
+[
+  {
+    "name": "Embedding Baseline [All]",
+    "n_queries": 294,
+    "mrr": 0.0332,
+    "recall@1": 0.017,
+    "recall@5": 0.0476,
+    "recall@10": 0.0918,
+    "ndcg@1": 0.017,
+    "ndcg@5": 0.0263,
+    "ndcg@10": 0.0385,
+    "group": "All",
+    "retriever": "Embedding Baseline"
+  },
+  {
+    "name": "Temporal KG (\u03bb=0.3) [All]",
+    "n_queries": 294,
+    "mrr": 0.0477,
+    "recall@1": 0.0272,
+    "recall@5": 0.068,
+    "recall@10": 0.1088,
+    "ndcg@1": 0.0272,
+    "ndcg@5": 0.0413,
+    "ndcg@10": 0.0525,
+    "group": "All",
+    "retriever": "Temporal KG (\u03bb=0.3)"
+  },
+  {
+    "name": "Embedding Baseline [Drift]",
+    "n_queries": 21,
+    "mrr": 0.0,
+    "recall@1": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "ndcg@1": 0.0,
+    "ndcg@5": 0.0,
+    "ndcg@10": 0.0,
+    "group": "Drift",
+    "retriever": "Embedding Baseline"
+  },
+  {
+    "name": "Temporal KG (\u03bb=0.3) [Drift]",
+    "n_queries": 21,
+    "mrr": 0.0,
+    "recall@1": 0.0,
+    "recall@5": 0.0,
+    "recall@10": 0.0,
+    "ndcg@1": 0.0,
+    "ndcg@5": 0.0,
+    "ndcg@10": 0.0,
+    "group": "Drift",
+    "retriever": "Temporal KG (\u03bb=0.3)"
+  },
+  {
+    "name": "Embedding Baseline [No-Drift]",
+    "n_queries": 273,
+    "mrr": 0.0357,
+    "recall@1": 0.0183,
+    "recall@5": 0.0513,
+    "recall@10": 0.0989,
+    "ndcg@1": 0.0183,
+    "ndcg@5": 0.0283,
+    "ndcg@10": 0.0415,
+    "group": "No-Drift",
+    "retriever": "Embedding Baseline"
+  },
+  {
+    "name": "Temporal KG (\u03bb=0.3) [No-Drift]",
+    "n_queries": 273,
+    "mrr": 0.0513,
+    "recall@1": 0.0293,
+    "recall@5": 0.0733,
+    "recall@10": 0.1172,
+    "ndcg@1": 0.0293,
+    "ndcg@5": 0.0445,
+    "ndcg@10": 0.0565,
+    "group": "No-Drift",
+    "retriever": "Temporal KG (\u03bb=0.3)"
+  }
+]

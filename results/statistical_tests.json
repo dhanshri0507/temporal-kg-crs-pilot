@@ -1,0 +1,84 @@
+{
+  "_audit_note": "All numeric values are unchanged from the original experiment run. Annotation fields (_ties_*, _interpretation) added in documentation pass 2026-07-17. See ties_analysis.md for full derivation.",
+  "_random_baseline": {
+    "recall@5": 0.01168,
+    "recall@10": 0.02336,
+    "ndcg@5": 0.00689,
+    "mrr": 0.01416,
+    "note": "Expected values for uniform random ranking over 428 candidates. Recall@K = K/428."
+  },
+  "All": {
+    "recall@5": {
+      "n_pairs": 100,
+      "mean_diff": 0.02033,
+      "p_value": 0.02354,
+      "effect_size_r": 1.0,
+      "effect_label": "large",
+      "significant_005": true,
+      "_ties_n_tied": 94,
+      "_ties_n_used": 6,
+      "_ties_n_wins": 6,
+      "_ties_n_losses": 0,
+      "_ties_p_pratt": 0.01430,
+      "_interpretation": "CRITICAL: The Wilcoxon test ran on N_non-tied=6 pairs after 94 exact-tie conversations were dropped. All 6 non-tied pairs favoured Temporal (zero losses), guaranteeing r=1.000 by arithmetic. This is a consistent but very sparse signal. The p_pratt (0.0143) vs p_wilcox (0.0235) difference is small (Delta=0.009), confirming result is not an artifact of tie-handling specifically — but IS an artifact of small non-tied N. Do not describe as 'large effect across the dataset'; describe as 'consistent signal in 6/100 conversations where temporal signal was informative'."
+    },
+    "ndcg@5": {
+      "n_pairs": 100,
+      "mean_diff": 0.01148,
+      "p_value": 0.15183,
+      "effect_size_r": 0.995,
+      "effect_label": "large",
+      "significant_005": false,
+      "_interpretation": "Not significant at alpha=0.05. The high r value (0.995) is similarly affected by the small non-tied N structure; do not interpret as strong evidence."
+    }
+  },
+  "Drift": {
+    "recall@5": {
+      "n_pairs": 6,
+      "mean_diff": 0.0,
+      "p_value": 1.0,
+      "effect_size_r": 0.0,
+      "effect_label": "negligible",
+      "significant_005": false,
+      "_ties_n_tied": 6,
+      "_ties_n_used": 0,
+      "_ties_n_wins": 0,
+      "_ties_n_losses": 0,
+      "_interpretation": "UNINFORMATIVE: All 6 drift conversations produced tied pairs (Δ=0). N_non-tied=0. The Wilcoxon test could not run meaningfully; p=1.0 is vacuous, not evidence of no effect. The drift split is too small for any conclusion."
+    },
+    "ndcg@5": {
+      "n_pairs": 6,
+      "mean_diff": 0.0,
+      "p_value": 1.0,
+      "effect_size_r": 0.0,
+      "effect_label": "negligible",
+      "significant_005": false,
+      "_interpretation": "Same as recall@5 — uninformative due to N_non-tied=0."
+    }
+  },
+  "No-Drift": {
+    "recall@5": {
+      "n_pairs": 94,
+      "mean_diff": 0.02163,
+      "p_value": 0.02354,
+      "effect_size_r": 1.0,
+      "effect_label": "large",
+      "significant_005": true,
+      "_ties_n_tied": 88,
+      "_ties_n_used": 6,
+      "_ties_n_wins": 6,
+      "_ties_n_losses": 0,
+      "_ties_p_pratt": 0.01430,
+      "_interpretation": "Same structure as All split (the 6 non-tied pairs all belong to the No-Drift group). The No-Drift split result and the All split result are driven by identical conversation pairs."
+    },
+    "ndcg@5": {
+      "n_pairs": 94,
+      "mean_diff": 0.01221,
+      "p_value": 0.15183,
+      "effect_size_r": 0.9944,
+      "effect_label": "large",
+      "significant_005": false,
+      "_interpretation": "Not significant. Same sparsity caveat as All/ndcg@5."
+    }
+  }
+}

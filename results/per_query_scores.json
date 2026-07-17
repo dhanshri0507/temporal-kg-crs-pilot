@@ -1,0 +1,3891 @@
+[
+  {
+    "conv_id": 2473,
+    "query_turn": 5,
+    "gt_movies": [
+      "94056"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16183,
+    "query_turn": 5,
+    "gt_movies": [
+      "138962",
+      "204455"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16183,
+    "query_turn": 6,
+    "gt_movies": [
+      "178502",
+      "155645"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16183,
+    "query_turn": 9,
+    "gt_movies": [
+      "140066"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 1.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 1.0
+  },
+  {
+    "conv_id": 5429,
+    "query_turn": 1,
+    "gt_movies": [
+      "100271"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5429,
+    "query_turn": 4,
+    "gt_movies": [
+      "161747"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8424,
+    "query_turn": 3,
+    "gt_movies": [
+      "157924"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.14285714285714285,
+    "mrr_temp": 0.14285714285714285
+  },
+  {
+    "conv_id": 8424,
+    "query_turn": 5,
+    "gt_movies": [
+      "108278"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8424,
+    "query_turn": 8,
+    "gt_movies": [
+      "190246",
+      "80067"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8424,
+    "query_turn": 12,
+    "gt_movies": [
+      "107514"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8407,
+    "query_turn": 4,
+    "gt_movies": [
+      "111262"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8407,
+    "query_turn": 7,
+    "gt_movies": [
+      "156695"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8407,
+    "query_turn": 8,
+    "gt_movies": [
+      "162647"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8407,
+    "query_turn": 12,
+    "gt_movies": [
+      "184509"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18382,
+    "query_turn": 2,
+    "gt_movies": [
+      "111540"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18382,
+    "query_turn": 4,
+    "gt_movies": [
+      "88141"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18382,
+    "query_turn": 7,
+    "gt_movies": [
+      "79698"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18382,
+    "query_turn": 10,
+    "gt_movies": [
+      "154980",
+      "158111"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6596,
+    "query_turn": 5,
+    "gt_movies": [
+      "205266"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6596,
+    "query_turn": 10,
+    "gt_movies": [
+      "205267"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.16666666666666666,
+    "mrr_temp": 0.16666666666666666
+  },
+  {
+    "conv_id": 9732,
+    "query_turn": 3,
+    "gt_movies": [
+      "180224"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9732,
+    "query_turn": 6,
+    "gt_movies": [
+      "185171"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9732,
+    "query_turn": 9,
+    "gt_movies": [
+      "152329"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9732,
+    "query_turn": 10,
+    "gt_movies": [
+      "196366"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9732,
+    "query_turn": 13,
+    "gt_movies": [
+      "169601"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12631,
+    "query_turn": 8,
+    "gt_movies": [
+      "76706"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12631,
+    "query_turn": 9,
+    "gt_movies": [
+      "96021"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12631,
+    "query_turn": 10,
+    "gt_movies": [
+      "138141"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6276,
+    "query_turn": 2,
+    "gt_movies": [
+      "138962",
+      "204455"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6276,
+    "query_turn": 3,
+    "gt_movies": [
+      "177112"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5134,
+    "query_turn": 1,
+    "gt_movies": [
+      "103175"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5134,
+    "query_turn": 5,
+    "gt_movies": [
+      "201761"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5539,
+    "query_turn": 7,
+    "gt_movies": [
+      "149260"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5539,
+    "query_turn": 10,
+    "gt_movies": [
+      "115908"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5539,
+    "query_turn": 11,
+    "gt_movies": [
+      "200228"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16760,
+    "query_turn": 2,
+    "gt_movies": [
+      "82894"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16760,
+    "query_turn": 5,
+    "gt_movies": [
+      "188780"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16760,
+    "query_turn": 6,
+    "gt_movies": [
+      "108801"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16760,
+    "query_turn": 8,
+    "gt_movies": [
+      "188780"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16760,
+    "query_turn": 10,
+    "gt_movies": [
+      "162647"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10012,
+    "query_turn": 3,
+    "gt_movies": [
+      "161332"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10012,
+    "query_turn": 4,
+    "gt_movies": [
+      "204849"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10012,
+    "query_turn": 8,
+    "gt_movies": [
+      "173575",
+      "119144"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10012,
+    "query_turn": 10,
+    "gt_movies": [
+      "119144"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12490,
+    "query_turn": 1,
+    "gt_movies": [
+      "187028"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12490,
+    "query_turn": 3,
+    "gt_movies": [
+      "105589"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12490,
+    "query_turn": 6,
+    "gt_movies": [
+      "202190"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12490,
+    "query_turn": 8,
+    "gt_movies": [
+      "78186",
+      "205435"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.6131471927654584,
+    "ndcg@5_temp": 0.38685280723454163,
+    "mrr_base": 1.0,
+    "mrr_temp": 0.5
+  },
+  {
+    "conv_id": 18420,
+    "query_turn": 2,
+    "gt_movies": [
+      "199831"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18420,
+    "query_turn": 5,
+    "gt_movies": [
+      "118762"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18420,
+    "query_turn": 7,
+    "gt_movies": [
+      "135571"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3129,
+    "query_turn": 3,
+    "gt_movies": [
+      "120405"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3129,
+    "query_turn": 5,
+    "gt_movies": [
+      "201259"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3129,
+    "query_turn": 11,
+    "gt_movies": [
+      "176541"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18898,
+    "query_turn": 1,
+    "gt_movies": [
+      "173575"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18898,
+    "query_turn": 4,
+    "gt_movies": [
+      "131869"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.38685280723454163,
+    "ndcg@5_temp": 1.0,
+    "mrr_base": 0.2,
+    "mrr_temp": 1.0
+  },
+  {
+    "conv_id": 18898,
+    "query_turn": 7,
+    "gt_movies": [
+      "201761",
+      "81792"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18898,
+    "query_turn": 10,
+    "gt_movies": [
+      "180926"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3641,
+    "query_turn": 2,
+    "gt_movies": [
+      "184464",
+      "133560",
+      "156695"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3641,
+    "query_turn": 4,
+    "gt_movies": [
+      "185733"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19184,
+    "query_turn": 6,
+    "gt_movies": [
+      "205430"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19184,
+    "query_turn": 11,
+    "gt_movies": [
+      "124545"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19184,
+    "query_turn": 16,
+    "gt_movies": [
+      "102752"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19184,
+    "query_turn": 19,
+    "gt_movies": [
+      "202418"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19184,
+    "query_turn": 22,
+    "gt_movies": [
+      "83552"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19184,
+    "query_turn": 26,
+    "gt_movies": [
+      "80067"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 13808,
+    "query_turn": 5,
+    "gt_movies": [
+      "77628",
+      "183086"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 13808,
+    "query_turn": 6,
+    "gt_movies": [
+      "98939"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 13808,
+    "query_turn": 9,
+    "gt_movies": [
+      "147842"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2068,
+    "query_turn": 6,
+    "gt_movies": [
+      "194202"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2068,
+    "query_turn": 9,
+    "gt_movies": [
+      "151005"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2068,
+    "query_turn": 11,
+    "gt_movies": [
+      "127196"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19899,
+    "query_turn": 3,
+    "gt_movies": [
+      "150352"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19899,
+    "query_turn": 5,
+    "gt_movies": [
+      "146767"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.5,
+    "ndcg@5_temp": 0.5,
+    "mrr_base": 0.3333333333333333,
+    "mrr_temp": 0.3333333333333333
+  },
+  {
+    "conv_id": 19899,
+    "query_turn": 6,
+    "gt_movies": [
+      "91552"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 19899,
+    "query_turn": 7,
+    "gt_movies": [
+      "187028"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18505,
+    "query_turn": 3,
+    "gt_movies": [
+      "105827"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18505,
+    "query_turn": 5,
+    "gt_movies": [
+      "103257"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18505,
+    "query_turn": 10,
+    "gt_movies": [
+      "204895"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.43067655807339306,
+    "ndcg@5_temp": 0.5,
+    "mrr_base": 0.25,
+    "mrr_temp": 0.3333333333333333
+  },
+  {
+    "conv_id": 11811,
+    "query_turn": 4,
+    "gt_movies": [
+      "192975"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 11811,
+    "query_turn": 5,
+    "gt_movies": [
+      "86995"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 11811,
+    "query_turn": 6,
+    "gt_movies": [
+      "91332"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 11811,
+    "query_turn": 8,
+    "gt_movies": [
+      "120003"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5288,
+    "query_turn": 2,
+    "gt_movies": [
+      "90120",
+      "151350"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5288,
+    "query_turn": 4,
+    "gt_movies": [
+      "203907",
+      "78418"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12447,
+    "query_turn": 4,
+    "gt_movies": [
+      "78099"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12447,
+    "query_turn": 5,
+    "gt_movies": [
+      "177581"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12447,
+    "query_turn": 6,
+    "gt_movies": [
+      "181896"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12447,
+    "query_turn": 8,
+    "gt_movies": [
+      "173922"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6829,
+    "query_turn": 2,
+    "gt_movies": [
+      "204455"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6829,
+    "query_turn": 3,
+    "gt_movies": [
+      "190814",
+      "89725",
+      "205060"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6829,
+    "query_turn": 5,
+    "gt_movies": [
+      "83552"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6829,
+    "query_turn": 6,
+    "gt_movies": [
+      "204478"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6829,
+    "query_turn": 10,
+    "gt_movies": [
+      "91313"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5519,
+    "query_turn": 2,
+    "gt_movies": [
+      "79968",
+      "184418"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5519,
+    "query_turn": 4,
+    "gt_movies": [
+      "144347",
+      "181776",
+      "182157"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.46927872602275644,
+    "mrr_base": 0.0,
+    "mrr_temp": 1.0
+  },
+  {
+    "conv_id": 1940,
+    "query_turn": 3,
+    "gt_movies": [
+      "204331"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 1940,
+    "query_turn": 7,
+    "gt_movies": [
+      "114341"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17208,
+    "query_turn": 7,
+    "gt_movies": [
+      "92106"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17208,
+    "query_turn": 12,
+    "gt_movies": [
+      "142823"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17208,
+    "query_turn": 26,
+    "gt_movies": [
+      "122126"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16751,
+    "query_turn": 5,
+    "gt_movies": [
+      "150305",
+      "142933"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.23719771276929622,
+    "ndcg@5_temp": 0.23719771276929622,
+    "mrr_base": 0.2,
+    "mrr_temp": 0.2
+  },
+  {
+    "conv_id": 16751,
+    "query_turn": 7,
+    "gt_movies": [
+      "101081",
+      "202175"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.38685280723454163,
+    "ndcg@5_temp": 0.3065735963827292,
+    "mrr_base": 0.5,
+    "mrr_temp": 0.3333333333333333
+  },
+  {
+    "conv_id": 2327,
+    "query_turn": 3,
+    "gt_movies": [
+      "111918"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2327,
+    "query_turn": 6,
+    "gt_movies": [
+      "124142"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2327,
+    "query_turn": 8,
+    "gt_movies": [
+      "146481"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15768,
+    "query_turn": 4,
+    "gt_movies": [
+      "159885",
+      "107265"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15768,
+    "query_turn": 6,
+    "gt_movies": [
+      "154844",
+      "162647"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8700,
+    "query_turn": 2,
+    "gt_movies": [
+      "151102"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8700,
+    "query_turn": 3,
+    "gt_movies": [
+      "90950"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8700,
+    "query_turn": 5,
+    "gt_movies": [
+      "127188"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8700,
+    "query_turn": 8,
+    "gt_movies": [
+      "92882"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3644,
+    "query_turn": 2,
+    "gt_movies": [
+      "122208",
+      "111099"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3644,
+    "query_turn": 3,
+    "gt_movies": [
+      "99324"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12336,
+    "query_turn": 2,
+    "gt_movies": [
+      "75981"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5466,
+    "query_turn": 2,
+    "gt_movies": [
+      "146463",
+      "88526"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5466,
+    "query_turn": 3,
+    "gt_movies": [
+      "144669"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5466,
+    "query_turn": 7,
+    "gt_movies": [
+      "91332"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5466,
+    "query_turn": 10,
+    "gt_movies": [
+      "199184"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5466,
+    "query_turn": 13,
+    "gt_movies": [
+      "129433"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4619,
+    "query_turn": 3,
+    "gt_movies": [
+      "151837"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4619,
+    "query_turn": 6,
+    "gt_movies": [
+      "121563",
+      "83853"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4619,
+    "query_turn": 8,
+    "gt_movies": [
+      "151837"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4619,
+    "query_turn": 11,
+    "gt_movies": [
+      "192509"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4619,
+    "query_turn": 14,
+    "gt_movies": [
+      "94243",
+      "78361"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.1111111111111111,
+    "mrr_temp": 0.1111111111111111
+  },
+  {
+    "conv_id": 6860,
+    "query_turn": 3,
+    "gt_movies": [
+      "92883"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6860,
+    "query_turn": 7,
+    "gt_movies": [
+      "122712"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4984,
+    "query_turn": 4,
+    "gt_movies": [
+      "140749"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4984,
+    "query_turn": 6,
+    "gt_movies": [
+      "175121"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4984,
+    "query_turn": 9,
+    "gt_movies": [
+      "176613"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2099,
+    "query_turn": 6,
+    "gt_movies": [
+      "156698"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2099,
+    "query_turn": 10,
+    "gt_movies": [
+      "184206"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2099,
+    "query_turn": 11,
+    "gt_movies": [
+      "122552"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2099,
+    "query_turn": 16,
+    "gt_movies": [
+      "184206"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8982,
+    "query_turn": 1,
+    "gt_movies": [
+      "179662"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8982,
+    "query_turn": 4,
+    "gt_movies": [
+      "139205"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8982,
+    "query_turn": 8,
+    "gt_movies": [
+      "127673"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.43067655807339306,
+    "ndcg@5_temp": 0.43067655807339306,
+    "mrr_base": 0.25,
+    "mrr_temp": 0.25
+  },
+  {
+    "conv_id": 6522,
+    "query_turn": 4,
+    "gt_movies": [
+      "187028"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6522,
+    "query_turn": 8,
+    "gt_movies": [
+      "146581"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6522,
+    "query_turn": 12,
+    "gt_movies": [
+      "184418"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6522,
+    "query_turn": 18,
+    "gt_movies": [
+      "176083"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15972,
+    "query_turn": 3,
+    "gt_movies": [
+      "187181",
+      "97959"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15972,
+    "query_turn": 7,
+    "gt_movies": [
+      "180899"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17826,
+    "query_turn": 6,
+    "gt_movies": [
+      "101081",
+      "166670",
+      "135789"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.1111111111111111,
+    "mrr_temp": 0.1111111111111111
+  },
+  {
+    "conv_id": 17826,
+    "query_turn": 8,
+    "gt_movies": [
+      "188939",
+      "152847"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17826,
+    "query_turn": 10,
+    "gt_movies": [
+      "101081"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 1.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 1.0
+  },
+  {
+    "conv_id": 17826,
+    "query_turn": 12,
+    "gt_movies": [
+      "187028"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17826,
+    "query_turn": 13,
+    "gt_movies": [
+      "123015"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 13748,
+    "query_turn": 3,
+    "gt_movies": [
+      "161313"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 13748,
+    "query_turn": 4,
+    "gt_movies": [
+      "144347"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 13748,
+    "query_turn": 7,
+    "gt_movies": [
+      "204974"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 13748,
+    "query_turn": 10,
+    "gt_movies": [
+      "119144"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5056,
+    "query_turn": 6,
+    "gt_movies": [
+      "90472"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5056,
+    "query_turn": 7,
+    "gt_movies": [
+      "197498"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15988,
+    "query_turn": 2,
+    "gt_movies": [
+      "179596",
+      "142356"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15988,
+    "query_turn": 5,
+    "gt_movies": [
+      "145455",
+      "132482"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.6131471927654584,
+    "mrr_base": 0.0,
+    "mrr_temp": 1.0
+  },
+  {
+    "conv_id": 15988,
+    "query_turn": 6,
+    "gt_movies": [
+      "136808"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2232,
+    "query_turn": 3,
+    "gt_movies": [
+      "81792"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2232,
+    "query_turn": 7,
+    "gt_movies": [
+      "176613"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.1,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2232,
+    "query_turn": 10,
+    "gt_movies": [
+      "115702"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15848,
+    "query_turn": 5,
+    "gt_movies": [
+      "105060"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15848,
+    "query_turn": 7,
+    "gt_movies": [
+      "144160"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9360,
+    "query_turn": 3,
+    "gt_movies": [
+      "111099"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9360,
+    "query_turn": 9,
+    "gt_movies": [
+      "141045"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.14285714285714285,
+    "mrr_temp": 0.14285714285714285
+  },
+  {
+    "conv_id": 9360,
+    "query_turn": 14,
+    "gt_movies": [
+      "141578"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6074,
+    "query_turn": 2,
+    "gt_movies": [
+      "194157",
+      "149720"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6074,
+    "query_turn": 3,
+    "gt_movies": [
+      "190285"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6074,
+    "query_turn": 5,
+    "gt_movies": [
+      "103892"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.6309297535714575,
+    "ndcg@5_temp": 0.6309297535714575,
+    "mrr_base": 0.5,
+    "mrr_temp": 0.5
+  },
+  {
+    "conv_id": 6074,
+    "query_turn": 6,
+    "gt_movies": [
+      "169717"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6074,
+    "query_turn": 13,
+    "gt_movies": [
+      "127275"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15088,
+    "query_turn": 4,
+    "gt_movies": [
+      "187028"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15088,
+    "query_turn": 7,
+    "gt_movies": [
+      "144779"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.1111111111111111,
+    "mrr_temp": 0.1111111111111111
+  },
+  {
+    "conv_id": 15088,
+    "query_turn": 11,
+    "gt_movies": [
+      "125431"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 1.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 1.0
+  },
+  {
+    "conv_id": 12138,
+    "query_turn": 6,
+    "gt_movies": [
+      "196481",
+      "99461"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12138,
+    "query_turn": 10,
+    "gt_movies": [
+      "134643",
+      "163739"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10825,
+    "query_turn": 5,
+    "gt_movies": [
+      "133249"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10825,
+    "query_turn": 6,
+    "gt_movies": [
+      "182731"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5944,
+    "query_turn": 7,
+    "gt_movies": [
+      "97219"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5944,
+    "query_turn": 8,
+    "gt_movies": [
+      "118353"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5944,
+    "query_turn": 11,
+    "gt_movies": [
+      "204466"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 11272,
+    "query_turn": 5,
+    "gt_movies": [
+      "156698",
+      "125591",
+      "130870"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6886,
+    "query_turn": 3,
+    "gt_movies": [
+      "96538"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6886,
+    "query_turn": 5,
+    "gt_movies": [
+      "187028"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6886,
+    "query_turn": 10,
+    "gt_movies": [
+      "161251"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6886,
+    "query_turn": 13,
+    "gt_movies": [
+      "141458"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2054,
+    "query_turn": 2,
+    "gt_movies": [
+      "147260"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2054,
+    "query_turn": 4,
+    "gt_movies": [
+      "135090"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2054,
+    "query_turn": 6,
+    "gt_movies": [
+      "91313"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 2054,
+    "query_turn": 8,
+    "gt_movies": [
+      "119090"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15263,
+    "query_turn": 6,
+    "gt_movies": [
+      "199972"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15263,
+    "query_turn": 7,
+    "gt_movies": [
+      "109642"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15263,
+    "query_turn": 10,
+    "gt_movies": [
+      "112719"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15263,
+    "query_turn": 13,
+    "gt_movies": [
+      "190285"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 784,
+    "query_turn": 1,
+    "gt_movies": [
+      "111540"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.14285714285714285,
+    "mrr_temp": 0.14285714285714285
+  },
+  {
+    "conv_id": 784,
+    "query_turn": 4,
+    "gt_movies": [
+      "164944",
+      "137674"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.14285714285714285,
+    "mrr_temp": 0.14285714285714285
+  },
+  {
+    "conv_id": 4184,
+    "query_turn": 5,
+    "gt_movies": [
+      "84798"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4184,
+    "query_turn": 8,
+    "gt_movies": [
+      "152847"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4184,
+    "query_turn": 10,
+    "gt_movies": [
+      "153411"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4184,
+    "query_turn": 12,
+    "gt_movies": [
+      "88624"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17904,
+    "query_turn": 7,
+    "gt_movies": [
+      "199385"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17904,
+    "query_turn": 8,
+    "gt_movies": [
+      "156094"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15557,
+    "query_turn": 4,
+    "gt_movies": [
+      "135943",
+      "120329"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5488,
+    "query_turn": 3,
+    "gt_movies": [
+      "146955"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5488,
+    "query_turn": 4,
+    "gt_movies": [
+      "182858"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5427,
+    "query_turn": 1,
+    "gt_movies": [
+      "122017"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5427,
+    "query_turn": 3,
+    "gt_movies": [
+      "178646"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16152,
+    "query_turn": 3,
+    "gt_movies": [
+      "178096"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16152,
+    "query_turn": 7,
+    "gt_movies": [
+      "148810",
+      "79136"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 16152,
+    "query_turn": 11,
+    "gt_movies": [
+      "87488"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 11505,
+    "query_turn": 3,
+    "gt_movies": [
+      "179485"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 11505,
+    "query_turn": 6,
+    "gt_movies": [
+      "186828"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 11505,
+    "query_turn": 8,
+    "gt_movies": [
+      "91277"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 519,
+    "query_turn": 2,
+    "gt_movies": [
+      "158208"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 519,
+    "query_turn": 5,
+    "gt_movies": [
+      "173785"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 519,
+    "query_turn": 7,
+    "gt_movies": [
+      "198742"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 519,
+    "query_turn": 9,
+    "gt_movies": [
+      "177276"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 519,
+    "query_turn": 14,
+    "gt_movies": [
+      "98088"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18631,
+    "query_turn": 4,
+    "gt_movies": [
+      "202256"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18631,
+    "query_turn": 6,
+    "gt_movies": [
+      "109049"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18631,
+    "query_turn": 8,
+    "gt_movies": [
+      "187028"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 18631,
+    "query_turn": 12,
+    "gt_movies": [
+      "78801",
+      "126375"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9139,
+    "query_turn": 5,
+    "gt_movies": [
+      "102290"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9139,
+    "query_turn": 7,
+    "gt_movies": [
+      "145744"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12104,
+    "query_turn": 8,
+    "gt_movies": [
+      "140749"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12104,
+    "query_turn": 11,
+    "gt_movies": [
+      "78418"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15985,
+    "query_turn": 4,
+    "gt_movies": [
+      "137821"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 15985,
+    "query_turn": 10,
+    "gt_movies": [
+      "185192"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8602,
+    "query_turn": 5,
+    "gt_movies": [
+      "88141"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.6309297535714575,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.5
+  },
+  {
+    "conv_id": 8602,
+    "query_turn": 9,
+    "gt_movies": [
+      "77376"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8602,
+    "query_turn": 13,
+    "gt_movies": [
+      "154980"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4897,
+    "query_turn": 4,
+    "gt_movies": [
+      "186620"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4897,
+    "query_turn": 6,
+    "gt_movies": [
+      "116864"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4897,
+    "query_turn": 8,
+    "gt_movies": [
+      "191025"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17831,
+    "query_turn": 6,
+    "gt_movies": [
+      "158390",
+      "172518",
+      "79698"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 17831,
+    "query_turn": 10,
+    "gt_movies": [
+      "172518"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6221,
+    "query_turn": 5,
+    "gt_movies": [
+      "181546"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.14285714285714285,
+    "mrr_temp": 0.125
+  },
+  {
+    "conv_id": 6221,
+    "query_turn": 8,
+    "gt_movies": [
+      "133236"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10092,
+    "query_turn": 3,
+    "gt_movies": [
+      "200135"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.5,
+    "ndcg@5_temp": 0.5,
+    "mrr_base": 0.3333333333333333,
+    "mrr_temp": 0.3333333333333333
+  },
+  {
+    "conv_id": 10092,
+    "query_turn": 5,
+    "gt_movies": [
+      "189531"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10092,
+    "query_turn": 7,
+    "gt_movies": [
+      "121814"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10092,
+    "query_turn": 8,
+    "gt_movies": [
+      "93523"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 7714,
+    "query_turn": 2,
+    "gt_movies": [
+      "200283",
+      "85750",
+      "129479"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 7714,
+    "query_turn": 5,
+    "gt_movies": [
+      "158329",
+      "135799"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 7714,
+    "query_turn": 7,
+    "gt_movies": [
+      "135799"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 7714,
+    "query_turn": 11,
+    "gt_movies": [
+      "158329"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9776,
+    "query_turn": 3,
+    "gt_movies": [
+      "111918"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9776,
+    "query_turn": 5,
+    "gt_movies": [
+      "179616",
+      "173282"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10443,
+    "query_turn": 4,
+    "gt_movies": [
+      "91332"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.14285714285714285,
+    "mrr_temp": 0.14285714285714285
+  },
+  {
+    "conv_id": 10443,
+    "query_turn": 7,
+    "gt_movies": [
+      "107554",
+      "95066"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10443,
+    "query_turn": 9,
+    "gt_movies": [
+      "140122",
+      "166069"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6590,
+    "query_turn": 5,
+    "gt_movies": [
+      "190285"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6590,
+    "query_turn": 7,
+    "gt_movies": [
+      "175096"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6590,
+    "query_turn": 13,
+    "gt_movies": [
+      "163215"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 6419,
+    "query_turn": 5,
+    "gt_movies": [
+      "115908",
+      "142573"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12755,
+    "query_turn": 1,
+    "gt_movies": [
+      "176326"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12755,
+    "query_turn": 6,
+    "gt_movies": [
+      "195675"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 12755,
+    "query_turn": 10,
+    "gt_movies": [
+      "205700"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10284,
+    "query_turn": 5,
+    "gt_movies": [
+      "204604"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10284,
+    "query_turn": 9,
+    "gt_movies": [
+      "83552"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10284,
+    "query_turn": 16,
+    "gt_movies": [
+      "120092"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10284,
+    "query_turn": 19,
+    "gt_movies": [
+      "81792"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4482,
+    "query_turn": 5,
+    "gt_movies": [
+      "199831"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4482,
+    "query_turn": 6,
+    "gt_movies": [
+      "90766"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4482,
+    "query_turn": 8,
+    "gt_movies": [
+      "190814"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4482,
+    "query_turn": 10,
+    "gt_movies": [
+      "140066"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 4482,
+    "query_turn": 13,
+    "gt_movies": [
+      "156698"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10714,
+    "query_turn": 0,
+    "gt_movies": [
+      "91332"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10714,
+    "query_turn": 1,
+    "gt_movies": [
+      "140122",
+      "95066",
+      "166069",
+      "164128"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 7962,
+    "query_turn": 6,
+    "gt_movies": [
+      "99244"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 1.0,
+    "ndcg@5_temp": 1.0,
+    "mrr_base": 1.0,
+    "mrr_temp": 1.0
+  },
+  {
+    "conv_id": 7962,
+    "query_turn": 9,
+    "gt_movies": [
+      "175836"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.125,
+    "mrr_temp": 0.125
+  },
+  {
+    "conv_id": 7962,
+    "query_turn": 14,
+    "gt_movies": [
+      "203424",
+      "76519"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 14843,
+    "query_turn": 5,
+    "gt_movies": [
+      "83552"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 14843,
+    "query_turn": 9,
+    "gt_movies": [
+      "89839",
+      "76177"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 600,
+    "query_turn": 3,
+    "gt_movies": [
+      "83105",
+      "202374"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.6131471927654584,
+    "ndcg@5_temp": 0.6131471927654584,
+    "mrr_base": 1.0,
+    "mrr_temp": 1.0
+  },
+  {
+    "conv_id": 600,
+    "query_turn": 5,
+    "gt_movies": [
+      "172088",
+      "85036"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3926,
+    "query_turn": 3,
+    "gt_movies": [
+      "202190"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 3926,
+    "query_turn": 8,
+    "gt_movies": [
+      "148114"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9706,
+    "query_turn": 5,
+    "gt_movies": [
+      "169617",
+      "93497"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 10633,
+    "query_turn": 6,
+    "gt_movies": [
+      "203730",
+      "128188",
+      "110635"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.1,
+    "mrr_temp": 0.1
+  },
+  {
+    "conv_id": 5737,
+    "query_turn": 2,
+    "gt_movies": [
+      "191932",
+      "194784"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5737,
+    "query_turn": 4,
+    "gt_movies": [
+      "167236"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 14512,
+    "query_turn": 3,
+    "gt_movies": [
+      "76012"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 14512,
+    "query_turn": 4,
+    "gt_movies": [
+      "202190",
+      "94056"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 14512,
+    "query_turn": 8,
+    "gt_movies": [
+      "135508"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5530,
+    "query_turn": 1,
+    "gt_movies": [
+      "144433"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5530,
+    "query_turn": 5,
+    "gt_movies": [
+      "107370"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 5530,
+    "query_turn": 6,
+    "gt_movies": [
+      "122138"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8702,
+    "query_turn": 2,
+    "gt_movies": [
+      "125118",
+      "86245"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.6131471927654584,
+    "ndcg@5_temp": 0.38685280723454163,
+    "mrr_base": 1.0,
+    "mrr_temp": 0.5
+  },
+  {
+    "conv_id": 8702,
+    "query_turn": 7,
+    "gt_movies": [
+      "151102"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 8702,
+    "query_turn": 8,
+    "gt_movies": [
+      "151102",
+      "121396"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9540,
+    "query_turn": 9,
+    "gt_movies": [
+      "162882",
+      "147669"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9540,
+    "query_turn": 11,
+    "gt_movies": [
+      "181299"
+    ],
+    "recall@5_base": 0.0,
+    "recall@5_temp": 0.0,
+    "ndcg@5_base": 0.0,
+    "ndcg@5_temp": 0.0,
+    "mrr_base": 0.0,
+    "mrr_temp": 0.0
+  },
+  {
+    "conv_id": 9540,
+    "query_turn": 13,
+    "gt_movies": [
+      "193257"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.6309297535714575,
+    "ndcg@5_temp": 0.5,
+    "mrr_base": 0.5,
+    "mrr_temp": 0.3333333333333333
+  },
+  {
+    "conv_id": 15615,
+    "query_turn": 4,
+    "gt_movies": [
+      "132481",
+      "166357",
+      "164159"
+    ],
+    "recall@5_base": 1.0,
+    "recall@5_temp": 1.0,
+    "ndcg@5_base": 0.7653606369886217,
+    "ndcg@5_temp": 0.4367467095119258,
+    "mrr_base": 1.0,
+    "mrr_temp": 0.3333333333333333
+  }
+]
